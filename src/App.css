@@ -1,0 +1,146 @@
+/* 1. Google Fonts Se Modern Font Import Kiya */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif; /* Poppins font pure app par apply ho jayega */
+}
+
+/* 2. Premium Sunrise Gradient Background */
+.container {
+  min-height: 100vh;
+  /* Image jesa behtareen dynamic gradient background */
+  background: linear-gradient(135deg, #aedefc 0%, #ffdcb8 50%, #ffb07c 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px; /* Mobile par edges se safe gap rakhega */
+}
+
+.container h1 {
+  color: #2c3e50; /* Darker modern text color */
+  font-weight: 700;
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+
+/* 3. Search Bar Area */
+.search-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+  width: 100%;          
+  max-width: 400px; /* Desktop par size theek rahega */
+}
+
+.search-bar input {
+  padding: 14px 18px;
+  flex: 1;              
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 12px; /* Smoother edges */
+  font-size: 1rem;
+  min-width: 0;         
+  outline: none;
+  /* Translucent input background (semi-transparent) */
+  background: rgba(255, 255, 255, 0.7);
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+/* Input Par Click Karte Hi Glow Effect */
+.search-bar input:focus {
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.search-bar button {
+  padding: 14px 24px;
+  border: none;
+  cursor: pointer;
+  border-radius: 12px;
+  white-space: nowrap;  
+  background: #333333; /* Dark clean accent button */
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.search-bar button:hover {
+  background: #111111;
+  transform: translateY(-1px); /* Halka sa upar uthega hover par */
+}
+
+.search-bar button:active {
+  transform: translateY(1px); /* Click par dabne ka effect */
+}
+
+/* 4. Glassmorphism Weather Card (Semi-Transparent Premium Look) */
+.weather-card {
+  width: 100%;          
+  max-width: 360px; /* Card ko thoda aur space diya standard look ke liye */
+  /* Transparent white look jo background ko piche se blur karega */
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(12px); 
+  -webkit-backdrop-filter: blur(12px); /* Safari support */
+  
+  padding: 35px 25px;
+  border-radius: 24px; /* Premium curved corners */
+  text-align: center;
+  
+  /* Soft elegant shadows aur white border */
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05), 
+              0 5px 15px rgba(0, 0, 0, 0.03);
+  
+  transition: transform 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: scale(1.02); /* Card par hover karne se halka sa zoom effect */
+}
+
+/* Text elements inside card */
+.weather-card h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.weather-card h1 {
+  font-size: 3.8rem; /* Bara aur saaf temperature display */
+  font-weight: 700;
+  margin: 15px 0 5px 0;
+  color: #2c3e50;
+  letter-spacing: -1px;
+}
+
+.weather-card p {
+  font-size: 1.1rem;
+  color: #555555;
+  font-weight: 500;
+}
+
+/* 5. Mobile Responsiveness Fine-Tuning */
+@media (max-width: 400px) {
+  .container {
+    padding: 30px 15px; /* Chote phones par top space kam ho jayegi */
+  }
+  
+  .container h1 {
+    font-size: 1.8rem;
+  }
+  
+  .weather-card {
+    padding: 25px 20px;
+  }
+
+  .weather-card h1 {
+    font-size: 3.2rem;
+  }
+}
